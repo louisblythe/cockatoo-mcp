@@ -4,6 +4,10 @@ Create, edit and publish hosted business websites with owner-approved access.
 
 [Website](https://cockatoo.com.au/agents/) · [Documentation](https://cockatoo.com.au/docs/) · [Privacy](https://cockatoo.com.au/privacy/) · [Support](mailto:support@cockatoo.com.au)
 
+## What this repository contains
+
+This repository contains the public client configuration and registry metadata for Cockatoo’s hosted MCP integration. The [website editing case study](https://github.com/louisblythe/louisblythe/blob/main/cockatoo-ai-editing.md) explains how the product gives owners control over AI-proposed changes.
+
 ## Connect
 
 **Remote MCP endpoint:** `https://app.cockatoo.com.au/mcp`
