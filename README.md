@@ -1,4 +1,6 @@
 # Cockatoo MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-louisblythe-cockatoo-mcp-1a12f576/badge.svg)](https://www.tensorblock.co/mcp/servers/github-louisblythe-cockatoo-mcp-1a12f576)
+
 
 Create, edit and publish hosted business websites with owner-approved access.
 
